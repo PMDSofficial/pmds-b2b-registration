@@ -1,0 +1,9 @@
+{
+  "name": "pmds-b2b-registration-endpoint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Endpoint serverless: crea Azienda B2B su Shopify dal form di registrazione PMDS.",
+  "engines": {
+    "node": ">=18"
+  }
+}
